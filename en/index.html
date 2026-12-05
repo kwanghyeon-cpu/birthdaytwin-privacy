@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - DateBook</title>
+<!-- docs/privacy-policy.en.md에서 tools/privacy-html.mjs로 만든다. 직접 고치지 말 것. -->
+<style>
+  :root { --paper:#FFF8F1; --ink:#2A2220; --soft:#7A6C66; --rule:#EADDD4; --coral:#D2503C; }
+  @media (prefers-color-scheme: dark) { :root { --paper:#1B1615; --ink:#F3E9E4; --soft:#B5A69F; --rule:#3E3431; --coral:#FF8E78; } }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:20px; margin:32px 0 8px; border-bottom:2px solid var(--coral); padding-bottom:4px; }
+  .date { color:var(--soft); margin:0 0 24px; }
+  .lang { float:right; font-size:14px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { border-bottom:1px dashed var(--rule); padding:8px 6px; text-align:left; vertical-align:top; }
+  th { color:var(--coral); font-weight:600; }
+  a { color:var(--coral); }
+  .wrap { overflow-x:auto; }
+</style>
+</head>
+<body>
+<main>
+<a class="lang" href="../" lang="ko">한국어</a>
+<h1>DateBook Privacy Policy</h1>
+<p class="date">Effective date: December 5, 2026</p>
+<p>DateBook (the "app") is the English edition of 날짜도감. It runs when your phone's language is not Korean. The app has <strong>no sign-up, and the developer does not collect information that identifies you or send it to a developer server.</strong> The developer runs no servers. Ads at the bottom of the screen are served by Google AdMob; what Google processes is described in section 3.</p>
+<h2>1. Information the app handles</h2>
+<div class="wrap"><table>
+<tr><th>Information</th><th>When</th><th>Purpose</th><th>Where it stays</th></tr>
+<tr><td>Your birth date</td><td>When you enter it</td><td>Finding people born on the same day, your age and next birthday, the widget</td><td>Only on your device. Never sent anywhere</td></tr>
+<tr><td>Friends' names and birth dates</td><td>When you enter them</td><td>Friends' birthday list, birthday twins, the widget</td><td>Only on your device. Never sent anywhere</td></tr>
+<tr><td>Crash information</td><td>When the app closes unexpectedly</td><td>Finding and fixing the cause</td><td>Sent to Firebase Crashlytics (section 3). No birthdays or names</td></tr>
+<tr><td>Date to show the weather for (year, month, day) and the chosen city's station</td><td>When you open a result after tapping "Show the weather" once</td><td>Showing the weather actually recorded that day</td><td>Sent to NOAA (section 3). The weather received is stored on your device</td></tr>
+<tr><td>Date to look up (month and day) and article titles</td><td>When you open a result or the widget</td><td>Loading Wikipedia's date page and people's photos</td><td>Sent to Wikipedia (section 3). The data received is stored on your device and refreshed at most every 7 days</td></tr>
+</table></div>
+<p>Wikipedia only receives <strong>the month and day, without the year or any name</strong>. If you turn on "Weather that day", NOAA only receives <strong>the date (year, month, day) and the station ID of the city you chose</strong>. The app does not collect your name, phone number, email or location, and uses no analytics tools (only crash reporting). Birthdays, friends' names and the dates you look up are never used for ads or sent to Google.</p>
+<h2>2. Device permissions</h2>
+<div class="wrap"><table>
+<tr><th>Permission</th><th>Why</th></tr>
+<tr><td>Internet</td><td>To load date pages and photos from Wikipedia, the weather from NOAA, and banner ads</td></tr>
+<tr><td>Notifications</td><td>To remind you the morning before and on your and your friends' birthdays (asked the first time you add a birthday on Android 13 and later; you can turn it off in About)</td></tr>
+<tr><td>Advertising ID</td><td>For Google AdMob to show ads and measure them (added by the ads SDK)</td></tr>
+</table></div>
+<p>The app asks for no other permissions (no location, contacts or camera). Birthday reminders are created on the phone and send nothing out.</p>
+<h2>3. Services the app talks to</h2>
+<ul>
+<li><strong>Wikipedia and Wikimedia Commons (Wikimedia Foundation)</strong>: the app sends the month and day and article titles, and receives the date page and photos. Requests carry your device's IP address, which is handled under the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation Privacy Policy</a>.</li>
+<li><strong>Weather that day (NOAA National Centers for Environmental Information, ncei.noaa.gov)</strong>: after you tap "Show the weather" once, each result you open sends that date (year, month, day) and the station ID of the city you chose (for example USW00094728 for New York) to receive that day's record. The app does not use your location and does not say whose date it is or that it is a birthday. Requests carry your device's IP address, which is handled under <a href="https://www.noaa.gov/protecting-your-privacy">NOAA's privacy policy</a>. The weather received is stored on your device so the same day is not asked again.</li>
+<li><strong>Ads (Google AdMob)</strong>: banner ads appear at the bottom of the screen. To show ads and prevent fraud, Google may collect the advertising ID, IP address and device and app information, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can turn off personalized ads or delete your advertising ID in your phone's settings (Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt; Ads). Where consent is required (such as the EEA and the UK), Google's consent form appears before ads, and you can change your choice any time with "Ad privacy settings" in About.</li>
+<li><strong>Crash reporting (Google Firebase Crashlytics)</strong>: if the app crashes, the crash location, device model, OS version, app version and a random per-installation ID are sent to Google. No birthdays, names or looked-up dates. This is handled under <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a> and kept for 90 days.</li>
+<li><strong>Fonts (Google Play services)</strong>: the title font is downloaded through Google Play services. No information about you is sent.</li>
+</ul>
+<p>When you tap a person or event to open Wikipedia, or share a result, that app or website's own policy applies from then on. The share card image only goes to the app you choose.</p>
+<h2>4. Retention and deletion</h2>
+<p>Information stored on your device stays until you delete it or uninstall the app. You can delete a friend's birthday any time by tapping the friend and choosing "Delete"; uninstalling the app deletes everything. If Google backup is on, your birthday list may be included in your Google account's backup (data downloaded from Wikipedia and NOAA is not backed up).</p>
+<h2>5. Your rights</h2>
+<p>Because everything you enter stays on your device, you can see, change or delete it in the app at any time. The developer holds no copy of it. For questions about data processed by Google, Wikimedia or NOAA, use the links in section 3.</p>
+<h2>6. Children</h2>
+<p>The app is not directed to children under 13 and does not knowingly collect personal information from them.</p>
+<h2>7. Contact</h2>
+<p>Privacy questions: <a href="mailto:kwanghyeon@kakao.com">kwanghyeon@kakao.com</a></p>
+<p>If this policy changes, the new version will be posted on this page and noted in the store listing.</p>
+</main>
+</body>
+</html>
