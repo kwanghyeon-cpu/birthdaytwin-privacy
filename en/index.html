@@ -25,7 +25,7 @@
 <main>
 <a class="lang" href="../" lang="ko">한국어</a>
 <h1>DateBook Privacy Policy</h1>
-<p class="date">Effective date: December 5, 2026</p>
+<p class="date">Effective date: December 17, 2026 (previous: December 5, 2026)</p>
 <p>DateBook (the "app") is the English edition of 날짜도감. It runs when your phone's language is not Korean. The app has <strong>no sign-up, and the developer does not collect information that identifies you or send it to a developer server.</strong> The developer runs no servers. Ads at the bottom of the screen are served by Google AdMob; what Google processes is described in section 3.</p>
 <h2>1. Information the app handles</h2>
 <div class="wrap"><table>
@@ -34,6 +34,7 @@
 <tr><td>Friends' names and birth dates</td><td>When you enter them</td><td>Friends' birthday list, birthday twins, the widget</td><td>Only on your device. Never sent anywhere</td></tr>
 <tr><td>Crash information</td><td>When the app closes unexpectedly</td><td>Finding and fixing the cause</td><td>Sent to Firebase Crashlytics (section 3). No birthdays or names</td></tr>
 <tr><td>Date to show the weather for (year, month, day) and the chosen city's station</td><td>When you open a result after tapping "Show the weather" once</td><td>Showing the weather actually recorded that day</td><td>Sent to NOAA (section 3). The weather received is stored on your device</td></tr>
+<tr><td>The name and birthday of one contact you pick</td><td>When you tap "Import from contacts" while adding a friend and pick someone</td><td>Filling in the friend's name and birthday</td><td>Read on your device only. Only what you check and save stays on your device; never sent anywhere</td></tr>
 <tr><td>Date to look up (month and day) and article titles</td><td>When you open a result or the widget</td><td>Loading Wikipedia's date page and people's photos</td><td>Sent to Wikipedia (section 3). The data received is stored on your device and refreshed at most every 7 days</td></tr>
 </table></div>
 <p>Wikipedia only receives <strong>the month and day, without the year or any name</strong>. If you turn on "Weather that day", NOAA only receives <strong>the date (year, month, day) and the station ID of the city you chose</strong>. The app does not collect your name, phone number, email or location, and uses no analytics tools (only crash reporting). Birthdays, friends' names and the dates you look up are never used for ads or sent to Google.</p>
@@ -41,10 +42,11 @@
 <div class="wrap"><table>
 <tr><th>Permission</th><th>Why</th></tr>
 <tr><td>Internet</td><td>To load date pages and photos from Wikipedia, the weather from NOAA, and banner ads</td></tr>
-<tr><td>Notifications</td><td>To remind you the morning before and on your and your friends' birthdays (asked the first time you add a birthday on Android 13 and later; you can turn it off in About)</td></tr>
+<tr><td>Notifications</td><td>To remind you the morning before and on your and your friends' birthdays and day milestones such as 10,000 days (asked the first time you add a birthday on Android 13 and later; you can turn it off in About)</td></tr>
 <tr><td>Advertising ID</td><td>For Google AdMob to show ads and measure them (added by the ads SDK)</td></tr>
+<tr><td>Read contacts (optional)</td><td>To read the birthday of the person you pick with "Import from contacts" when adding a friend. Asked only when you tap that button; without it you can still import just the name or type the birthday</td></tr>
 </table></div>
-<p>The app asks for no other permissions (no location, contacts or camera). Birthday reminders are created on the phone and send nothing out.</p>
+<p>The app asks for no other permissions (no location or camera). Birthday reminders are created on the phone and send nothing out.</p>
 <h2>3. Services the app talks to</h2>
 <ul>
 <li><strong>Wikipedia and Wikimedia Commons (Wikimedia Foundation)</strong>: the app sends the month and day and article titles, and receives the date page and photos. Requests carry your device's IP address, which is handled under the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation Privacy Policy</a>.</li>
